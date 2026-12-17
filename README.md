@@ -2,6 +2,16 @@
 
 I build local tools around AI usage and speech, plus a set of [Big Ambitions](https://store.steampowered.com/app/1331550/Big_Ambitions/) mods.
 
+## Thank you, Big Ambitions community!
+
+Our Steam recap showed **128,685 Workshop item subscriptions**. We were genuinely surprised by the enthusiasm for our Big Ambitions mods, including **[Voogle Route](https://github.com/capisoft-lib/BigAmbitions_VoogleRoute)** and the libraries that support it.
+
+Thank you to everyone who subscribed, played, shared feedback, and helped others discover our mods. Your support means a lot to us and motivates us to keep improving them!
+
+<img src="assets/steam-workshop-recap.png" width="360" alt="Steam recap showing 128,685 Workshop item subscribers">
+
+*The total includes subscriptions to individual items. The same player can be counted more than once.*
+
 ## CapiGames Studio
 
 I also make games through CapiGames Studio. Explore the games and projects in development at [capigames.studio](https://capigames.studio).

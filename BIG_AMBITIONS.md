@@ -8,7 +8,9 @@ Our Steam recap showed **128,685 Workshop item subscriptions**. We were genuinel
 
 Thank you to everyone who subscribed, played, shared feedback, and helped others discover our mods. Your support means a lot to us and motivates us to keep improving them!
 
-<img src="assets/steam-workshop-recap.png" width="360" alt="Steam recap showing 128,685 Workshop item subscribers">
+<p align="center">
+  <img src="assets/steam-workshop-recap.png" width="360" alt="Steam recap showing 128,685 Workshop item subscribers">
+</p>
 
 *The total includes subscriptions to individual items. The same player can be counted more than once.*
 

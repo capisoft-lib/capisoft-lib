@@ -28,7 +28,7 @@ Thank you to everyone who subscribed, played, shared feedback, and helped others
 
 *The total includes subscriptions to individual items. The same player can be counted more than once.*
 
-**[Browse all Big Ambitions repositories](BIG_AMBITIONS.md)**
+**[Browse Big Ambitions mods and public repositories](BIG_AMBITIONS.md)**
 
 - **[Voogle Route](https://github.com/capisoft-lib/BigAmbitions_VoogleRoute)** — on-ground routes and optional auto-walk
 - **[Auto Shopping](https://github.com/capisoft-lib/BigAmbitions_AutoShopping)** — shop HUD, shelf routes, automated checkout

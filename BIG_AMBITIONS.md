@@ -4,7 +4,7 @@
 
 ## Thank you, Big Ambitions community!
 
-Our Steam recap showed **128,685 Workshop item subscriptions**. We were genuinely surprised by the enthusiasm for our Big Ambitions mods, including **[Voogle Route](https://github.com/capisoft-lib/BigAmbitions_VoogleRoute)** and the libraries that support it.
+Our Steam recap on **16 December 2026** showed **128,685 Workshop item subscriptions**. We were genuinely surprised by the enthusiasm for our Big Ambitions mods, including **[Voogle Route](https://github.com/capisoft-lib/BigAmbitions_VoogleRoute)** and the libraries that support it.
 
 Thank you to everyone who subscribed, played, shared feedback, and helped others discover our mods. Your support means a lot to us and motivates us to keep improving them!
 

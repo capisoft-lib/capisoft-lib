@@ -26,6 +26,8 @@ Docker: [capitaine/codex-usage-dashboard](https://hub.docker.com/r/capitaine/cod
 
 Mods on Steam Workshop. Source is public here.
 
+**[Browse all Big Ambitions repositories](BIG_AMBITIONS.md)**
+
 - **[Voogle Route](https://github.com/capisoft-lib/BigAmbitions_VoogleRoute)** — on-ground routes and optional auto-walk
 - **[Auto Shopping](https://github.com/capisoft-lib/BigAmbitions_AutoShopping)** — shop HUD, shelf routes, automated checkout
 - **[LIB BA Unified UI](https://github.com/capisoft-lib/BigAmbitions_LIB_BaUnifiedUI)** — shared vanilla-style UI library used by the mods above
